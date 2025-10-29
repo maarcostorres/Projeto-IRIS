@@ -1,2 +1,2 @@
-# AVL-Iris
+# IRIS-PROJETO ED2
 Projeto 2º BI - ED2 
